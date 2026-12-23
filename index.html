@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loot Oficial | Portal de Recargas Seguras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-conteudo">
+      <h1>⚡ Loot Oficial — Recarregue sem Medo</h1>
+      <p>Escolha seu jogo favorito e vá direto para a loja oficial da desenvolvedora com 100% de segurança.</p>
+      
+      <div class="controles">
+        <input type="text" id="busca" placeholder="Qual jogo você quer turbinar hoje?" onkeyup="aplicarFiltros()">
+        
+        <div class="filtros-plataforma">
+          <button class="filtro-btn ativo" onclick="selecionarPlataforma('todos', this)">Todos</button>
+          <button class="filtro-btn" onclick="selecionarPlataforma('pc', this)">PC</button>
+          <button class="filtro-btn" onclick="selecionarPlataforma('mobile', this)">Mobile</button>
+          <button class="filtro-btn" onclick="selecionarPlataforma('console', this)">Console</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="grid-jogos" id="lista-jogos">
+    <!-- Call of Duty: Warzone -->
+    <article class="card" data-nome="call of duty warzone cod points" data-plataforma="pc console mobile">
+      <div class="card-banner" style="background: linear-gradient(135deg, #1e293b, #0f172a);">
+        <img src="https://unsplash.com" alt="Call of Duty Warzone">
+        <span class="tag-plataforma">PC • Console • Mobile</span>
+      </div>
+      <div class="card-corpo">
+        <h2>Call of Duty: Warzone</h2>
+        <p>Loja oficial de Pontos COD (CP) e resgate de códigos da Activision.</p>
+        <div class="botoes">
+          <a href="https://callofduty.com" target="_blank" rel="noopener noreferrer" class="btn">Comprar Pontos COD</a>
+          <a href="https://callofduty.com" target="_blank" rel="noopener noreferrer" class="btn secundario">Resgatar Código</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Free Fire -->
+    <article class="card" data-nome="free fire garena diamantes" data-plataforma="mobile">
+      <div class="card-banner">
+        <img src="https://unsplash.com" alt="Free Fire">
+        <span class="tag-plataforma">Mobile</span>
+      </div>
+      <div class="card-corpo">
+        <h2>Free Fire</h2>
+        <p>Centro de Recarga oficial da Garena no Brasil para compra de Diamantes.</p>
+        <div class="botoes">
+          <a href="https://recargajogo.com.br" target="_blank" rel="noopener noreferrer" class="btn">Acessar Recarga Jogo</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Blood Strike -->
+    <article class="card" data-nome="blood strike netease gold" data-plataforma="pc mobile">
+      <div class="card-banner">
+        <img src="https://unsplash.com" alt="Blood Strike">
+        <span class="tag-plataforma">PC • Mobile</span>
+      </div>
+      <div class="card-corpo">
+        <h2>Blood Strike</h2>
+        <p>Portal oficial GamesClub da NetEase para recarga de Gold e Passes.</p>
+        <div class="botoes">
+          <a href="https://neteasegames.com" target="_blank" rel="noopener noreferrer" class="btn">Recarregar Gold</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Fortnite -->
+    <article class="card" data-nome="fortnite epic games v-bucks vbucks" data-plataforma="pc console mobile">
+      <div class="card-banner">
+        <img src="https://unsplash.com" alt="Fortnite">
+        <span class="tag-plataforma">PC • Console • Mobile</span>
+      </div>
+      <div class="card-corpo">
+        <h2>Fortnite</h2>
+        <p>Resgate oficial de cartões V-Bucks e códigos na sua conta Epic Games.</p>
+        <div class="botoes">
+          <a href="https://fortnite.com" target="_blank" rel="noopener noreferrer" class="btn">Resgatar V-Bucks</a>
+          <a href="https://epicgames.com" target="_blank" rel="noopener noreferrer" class="btn secundario">Resgatar Código Epic</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Minecraft -->
+    <article class="card" data-nome="minecraft minecoins mojang microsoft" data-plataforma="pc console mobile">
+      <div class="card-banner">
+        <img src="https://unsplash.com" alt="Minecraft">
+        <span class="tag-plataforma">PC • Console • Mobile</span>
+      </div>
+      <div class="card-corpo">
+        <h2>Minecraft</h2>
+        <p>Resgate oficial de Minecoins, Realms e códigos pré-pagos na conta Microsoft.</p>
+        <div class="botoes">
+          <a href="https://www.minecraft.net/pt-br/redeem" target="_blank" rel="noopener noreferrer" class="btn">Resgatar no Site Oficial</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Valorant -->
+    <article class="card" data-nome="valorant vp riot points" data-plataforma="pc console">
+      <div class="card-banner">
+        <img src="https://unsplash.com" alt="Valorant">
+        <span class="tag-plataforma">PC • Console</span>
+      </div>
+      <div class="card-corpo">
+        <h2>Valorant</h2>
+        <p>Resgate de cartões pré-pagos e códigos de Valorant Points (VP) da Riot.</p>
+        <div class="botoes">
+          <a href="https://shop.riotgames.com/redeem/" target="_blank" rel="noopener noreferrer" class="btn">Resgatar Código Riot</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- League of Legends -->
+    <article class="card" data-nome="league of legends lol rp riot points" data-plataforma="pc">
+      <div class="card-banner">
+        <img src="https://unsplash.com" alt="League of Legends">
+        <span class="tag-plataforma">PC</span>
+      </div>
+      <div class="card-corpo">
+        <h2>League of Legends</h2>
+        <p>Resgate oficial de Riot Points (RP) e cartões-presente Riot Cash no Brasil.</p>
+        <div class="botoes">
+          <a href="https://shop.riotgames.com/redeem/" target="_blank" rel="noopener noreferrer" class="btn">Resgatar RP / Riot Cash</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <p id="sem-resultados" class="aviso-vazio" style="display: none;">Nenhum jogo encontrado com esse filtro. Tente buscar outro nome!</p>
+
+  <footer>
+    <p>Aviso: Este site apenas redireciona para os portais oficiais das desenvolvedoras. Nunca informe sua senha fora do ambiente oficial.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
